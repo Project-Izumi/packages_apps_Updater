@@ -1,6 +1,6 @@
-Updater
-=======
-Simple application to download and apply OTA packages.
+# Project Izumi Updater
+
+Based on the Project Kasumi and LineageOS updater. Ocean checks the Project Izumi manifest repository for published updates.
 
 
 Server requirements
